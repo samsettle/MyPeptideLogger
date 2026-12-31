@@ -15,6 +15,7 @@ small{color:var(--m)}nav{position:fixed;bottom:0;left:0;right:0;display:flex;bac
 nav button{font-size:13px;padding:10px 0;margin:0;background:none;color:var(--m)}nav button.on{color:var(--a)}svg{width:100%}.two{display:flex;gap:8px}.two>*{flex:1;min-width:0}img{width:100%;border-radius:9px}
 summary{cursor:pointer;color:var(--a);font-weight:600;padding:10px 0}.tip{color:var(--m);margin:0}.status{font-size:18px;font-weight:600;margin:0 0 4px}.status.due{color:var(--a)}
 .warn{color:#e5883a;font-weight:600}
+input[type=date]{-webkit-appearance:none;appearance:none;display:block;min-width:0;max-width:100%;min-height:44px}
 </style></head><body><div id="v"></div><nav id="n"></nav><script>
 const K='mylog1',blank=()=>({meds:[],doses:[],weights:[],checks:[],photos:[],vials:[],records:[]});
 let D=blank();try{D=Object.assign(blank(),JSON.parse(localStorage.getItem(K)))}catch(e){}
